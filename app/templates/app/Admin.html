@@ -1,0 +1,22 @@
+<!-- admin_home.html -->
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Admin Home Page</title>
+</head>
+<body>
+    <h1>Admin Home Page</h1>
+    <hr>
+    <h3>Welcome, {{ admin_name }}!</h3>
+    <hr>
+    <h4>Menu:</h4>
+    <ul>
+        <li><a href="{% url 'manage_books' %}">Manage Books</a></li>
+        <li><a href="{% url 'manage_users' %}">Manage Users</a></li>
+        <li><a href="{% url 'manage_promotions' %}">Manage Promotions</a></li>
+        <li><a href="#">Reports</a></li>
+        <li><a href="#">Settings</a></li>
+        <li><a href="#">Logout</a></li>
+    </ul>
+</body>
+</html>
